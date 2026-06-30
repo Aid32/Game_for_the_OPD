@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="left-up" width="28" height="21" tilewidth="32" tileheight="32" infinite="0" nextlayerid="32" nextobjectid="799">
+ <tileset firstgid="1" source="32x32GridItemsAll.tsx"/>
+ <tileset firstgid="325" source="classic_furnitureset_withshadow.tsx"/>
+ <tileset firstgid="446" source="classic_room_door_tiles.tsx"/>
+ <tileset firstgid="662" source="cozy_interiors_free_spritesheet.tsx"/>
+ <tileset firstgid="746" source="fancy_mansion_furnitureset_withshadow.tsx"/>
+ <tileset firstgid="941" source="fancy_mansion_room_door_tiles.tsx"/>
+ <tileset firstgid="1157" source="Interiors_free_32x32.tsx"/>
+ <tileset firstgid="2581" source="professional_kitchen.tsx"/>
+ <tileset firstgid="2851" source="professional_kitchen_room_door_tiles.tsx"/>
+ <tileset firstgid="3067" source="rustic_furnitureset_withshadow.tsx"/>
+ <tileset firstgid="3175" source="rustic_room_door_tiles.tsx"/>
+ <layer id="1" name="пол" width="28" height="21">
+  <data encoding="csv">
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,
+3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324,3324
+</data>
+ </layer>
+ <layer id="11" name="ковры" width="28" height="21">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,1440,1441,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,1456,1457,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1404,1405,1406,1407,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,151,152,0,0,0,0,0,1420,1421,1422,1423,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,169,170,0,0,0,0,0,1436,1437,1438,1439,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,1832,1833,1834,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,1848,1849,1850,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1829,1830,1831,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,1845,1846,1847,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1426,1427,1428,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1442,1443,1444,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1458,1459,1460,0,0,153,154,0,0,0,0,0,0,0,0,0,0,0,0,151,152,151,152,0,0,0,0,
+0,1474,1475,1476,0,0,171,172,0,0,0,0,0,0,0,0,0,0,0,0,169,170,169,170,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,424,425,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,435,436,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="стены" width="28" height="21">
+  <data encoding="csv">
+2988,2988,2988,2988,2988,2988,2988,2988,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,
+2988,2988,2988,2988,2988,2988,2988,2988,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,734,
+3006,3006,3006,3006,3006,3006,3006,3006,741,741,0,0,741,741,741,741,741,741,741,741,741,741,741,741,741,741,741,741,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,583,584,584,584,584,584,584,584,584,584,584,584,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,601,602,602,602,602,602,602,602,602,602,602,602,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="7" name="перегородки, двери" width="28" height="21">
+  <data encoding="csv">
+0,0,0,0,0,0,0,2964,1919,1920,1919,1920,1919,1920,1919,1920,1919,1920,1919,1920,1919,1920,1919,1920,1919,1920,1919,1920,
+0,0,0,0,0,0,0,2964,0,0,608,2147484256,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2964,0,0,626,2147484274,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2964,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2964,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2964,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,2964,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2980,2980,2980,2980,2980,2980,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,475,475,475,475,475,475,475,475,475,475,475,475,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,493,493,493,493,493,493,493,493,493,493,493,493,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,523,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,523,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,523,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,523,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,523,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,523,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="мебель" width="28" height="21" offsetx="-2" offsety="-4">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1871,1872,0,0,2018,0,0,0,0,0,
+0,2660,2686,2687,2688,2689,2690,0,0,0,0,0,0,0,0,0,0,0,1887,1888,0,0,2034,0,0,0,1386,1387,
+0,2675,2701,2702,2703,2704,2705,0,0,0,0,0,0,0,0,0,0,0,1903,1904,0,0,2050,0,0,0,1402,1403,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2398,2399,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2414,2415,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2398,2399,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+2414,2415,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1874,1875,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1890,1891
+</data>
+ </layer>
+ <layer id="6" name="мебель 2" width="28" height="21">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1543,1544,0,0,0,
+0,2608,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1559,1560,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,877,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,890,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1317,1318,1319,1320,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1333,1334,1335,1336,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1349,1350,1351,1352,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="17" name="мебелть за другой">
+  <object id="375" gid="1515" x="32.6667" y="218" width="32" height="32"/>
+  <object id="376" gid="1499" x="32.6667" y="186" width="32" height="32"/>
+  <object id="377" gid="1516" x="132" y="212" width="32" height="32"/>
+  <object id="379" gid="1500" x="132.667" y="178.667" width="32" height="32"/>
+  <object id="383" gid="1497" x="63.3333" y="163.667" width="32" height="32"/>
+  <object id="384" gid="1905" x="-6.66667" y="321.333" width="32" height="32"/>
+  <object id="387" gid="1889" x="-6.66667" y="289.333" width="32" height="32"/>
+  <object id="388" gid="2000" x="256.667" y="239.333" width="32" height="32"/>
+  <object id="395" gid="2002" x="256.667" y="208.667" width="32" height="32"/>
+  <object id="398" gid="1986" x="257.333" y="176.667" width="32" height="32"/>
+  <object id="433" gid="2326" x="735.333" y="128" width="32" height="32"/>
+  <object id="434" gid="2327" x="766.667" y="128" width="32" height="32"/>
+  <object id="435" gid="2328" x="798" y="128" width="32" height="32"/>
+  <object id="436" gid="2310" x="736.667" y="96.6667" width="32" height="32"/>
+  <object id="437" gid="2311" x="768" y="96.6667" width="32" height="32"/>
+  <object id="438" gid="2312" x="799.333" y="96" width="32" height="32"/>
+  <object id="439" gid="867" x="866" y="263.333" width="32" height="32"/>
+  <object id="440" gid="854" x="866" y="232" width="32" height="32"/>
+  <object id="441" gid="841" x="866" y="200" width="32" height="32"/>
+  <object id="470" gid="3068" x="444.667" y="150.667" width="38" height="66"/>
+  <object id="754" name="jump" x="136" y="214" width="30" height="33">
+   <properties>
+    <property name="level" value="1"/>
+    <property name="required_level" value="0"/>
+    <property name="target_x" value="65"/>
+    <property name="target_y" value="190"/>
+   </properties>
+  </object>
+  <object id="756" name="jump" x="33" y="216" width="23" height="32">
+   <properties>
+    <property name="level" value="1"/>
+    <property name="required_level" value="0"/>
+    <property name="target_x" value="65"/>
+    <property name="target_y" value="190"/>
+   </properties>
+  </object>
+  <object id="757" name="collision" x="68" y="641" width="23" height="16">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="758" name="collision" x="518" y="106" width="10" height="14"/>
+  <object id="759" name="collision" x="152" y="343" width="20" height="23"/>
+  <object id="760" name="collision" x="605" y="472" width="10" height="17"/>
+  <object id="761" name="collision" x="736" y="258" width="13" height="27"/>
+ </objectgroup>
+ <objectgroup id="15" name="мебель">
+  <object id="421" gid="2097" x="1.33333" y="485.333" width="32" height="32"/>
+  <object id="422" gid="2081" x="1.33333" y="455.333" width="32" height="32"/>
+  <object id="423" gid="2065" x="1.33333" y="424" width="32" height="32"/>
+  <object id="425" gid="1372" x="725.333" y="150" width="32" height="32"/>
+  <object id="426" gid="1373" x="757.333" y="150" width="32" height="32"/>
+  <object id="427" gid="1374" x="788" y="150" width="32" height="32"/>
+  <object id="428" gid="1388" x="725.333" y="181.333" width="32" height="32"/>
+  <object id="429" gid="1389" x="756.667" y="181.333" width="32" height="32"/>
+  <object id="430" gid="1390" x="788.667" y="181.333" width="32" height="32"/>
+  <object id="431" gid="3154" x="674" y="255.333" width="56.6667" height="72.6667"/>
+  <object id="432" gid="3166" x="674.667" y="286" width="55.3333" height="32"/>
+  <object id="443" gid="865" x="549.333" y="672" width="32" height="32"/>
+  <object id="444" gid="866" x="580.667" y="672" width="32" height="32"/>
+  <object id="445" gid="852" x="549.333" y="640.667" width="32" height="32"/>
+  <object id="446" gid="853" x="580.667" y="640.667" width="32" height="32"/>
+  <object id="452" gid="765" x="595.333" y="674.667" width="32" height="32"/>
+  <object id="453" gid="766" x="626.667" y="674.667" width="32" height="32"/>
+  <object id="454" gid="752" x="595.333" y="643.333" width="32" height="32"/>
+  <object id="455" gid="753" x="626.667" y="643.333" width="32" height="32"/>
+  <object id="456" gid="865" x="658" y="672" width="32" height="32"/>
+  <object id="457" gid="866" x="689.333" y="672" width="32" height="32"/>
+  <object id="458" gid="852" x="658" y="640.667" width="32" height="32"/>
+  <object id="459" gid="853" x="689.333" y="640.667" width="32" height="32"/>
+  <object id="463" gid="815" x="416.667" y="566.667" width="32" height="32"/>
+  <object id="464" gid="828" x="416.667" y="596.667" width="32" height="32"/>
+  <object id="465" gid="822" x="415.333" y="618.667" width="32" height="32"/>
+  <object id="466" gid="835" x="415.333" y="648.667" width="32" height="32"/>
+  <object id="471" gid="2382" x="0.666667" y="515.333" width="32" height="32"/>
+  <object id="474" gid="2383" x="35.3333" y="515.333" width="32" height="32"/>
+  <object id="475" gid="2382" x="0.333333" y="384.667" width="32" height="32"/>
+  <object id="478" gid="2383" x="33.3333" y="384.667" width="32" height="32"/>
+ </objectgroup>
+ <layer id="26" name="стол" width="28" height="21">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1322,1323,1324,1325,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1338,1339,1340,1341,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,1354,1355,1356,1357,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="8" name="мелкая мебель">
+  <object id="89" gid="2616" x="190.791" y="81.9147" width="32" height="32"/>
+  <object id="90" gid="2605" x="77.056" y="70.2827" width="32" height="32"/>
+  <object id="91" gid="2604" x="115.829" y="68.9902" width="32" height="32"/>
+  <object id="92" gid="2592" x="153.31" y="90.9618" width="32" height="32"/>
+  <object id="93" gid="1392" x="93.8578" y="196.942" width="32" height="32"/>
+  <object id="94" gid="1377" x="53.792" y="224.084" width="32" height="32"/>
+  <object id="96" gid="389" x="277.385" y="146.537" width="44.9244" height="42.3396"/>
+  <object id="97" gid="67" x="255.413" y="115.518" width="53.9716" height="65.6036"/>
+  <object id="98" gid="76" x="389.828" y="80.6222" width="83.6978" height="48.8018"/>
+  <object id="100" gid="97" x="648.317" y="498.082" width="123.764" height="83.6978"/>
+  <object id="101" gid="100" x="817.627" y="597.6" width="83.6978" height="88.8676"/>
+  <object id="102" gid="41" x="815.042" y="474.818" width="79.8205" height="86.2827"/>
+  <object id="103" gid="41" x="507.44" y="485.157" width="91.4525" height="90.16"/>
+  <object id="104" gid="27" x="596.619" y="481.28" width="61.7262" height="55.264"/>
+  <object id="105" gid="27" x="759.467" y="482.573" width="64.3111" height="57.8489"/>
+  <object id="114" gid="7" x="639.27" y="429.582" width="32" height="32"/>
+  <object id="115" gid="6" x="526.827" y="75.4525" width="41.0471" height="41.0471"/>
+  <object id="116" gid="76" x="628.93" y="81.9147" width="74.6507" height="50.0942"/>
+  <object id="121" gid="9" x="146.848" y="353.328" width="64.3111" height="74.6507"/>
+  <object id="122" gid="402" x="71.8862" y="352.036" width="95.3298" height="37.1698"/>
+  <object id="123" gid="21" x="-18.5849" y="111.641" width="61.7262" height="91.4525"/>
+  <object id="128" gid="1" x="672.873" y="542.025" width="81.1129" height="66.896"/>
+  <object id="132" gid="894" x="727.266" y="284.869" width="86.2827" height="39.7547"/>
+  <object id="784" gid="30" x="-24" y="690" width="101" height="102"/>
+  <object id="787" gid="12" x="779" y="496" width="59" height="37"/>
+  <object id="788" gid="19" x="692" y="129" width="57" height="49"/>
+ </objectgroup>
+ <objectgroup id="10" name="мелкая мебель 2">
+  <object id="99" gid="111" x="389.828" y="100.009" width="100.5" height="69.4809"/>
+  <object id="106" gid="2" x="605.666" y="459.309" width="48.8018" height="38.4622"/>
+  <object id="107" gid="39" x="494.516" y="57.3582" width="32" height="32"/>
+  <object id="108" gid="39" x="755.59" y="423.12" width="32" height="32"/>
+  <object id="109" gid="29" x="450.573" y="664.807" width="65.6036" height="77.2356"/>
+  <object id="117" gid="111" x="626.345" y="103.886" width="92.7449" height="73.3582"/>
+  <object id="124" gid="19" x="79.6409" y="339.111" width="61.7262" height="61.7262"/>
+  <object id="126" gid="63" x="252.829" y="671.27" width="96.6222" height="53.9716"/>
+  <object id="127" gid="3" x="369.149" y="518.761" width="88.8676" height="82.4053">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="23" name="Items_Visual">
+  <object id="642" gid="1392" x="93.8578" y="196.942" width="32" height="32"/>
+  <object id="643" gid="1377" x="53.792" y="224.084" width="32" height="32"/>
+  <object id="644" name="plant_3" gid="419" x="16.4276" y="315.432" width="32" height="32"/>
+  <object id="658" gid="3120" x="777.696" y="155.584" width="59.1413" height="48.8018"/>
+  <object id="659" name="plant_2" gid="3119" x="559.261" y="126.729" width="46.2169" height="51.3867"/>
+  <object id="660" name="plant_7" gid="3117" x="795.655" y="662.222" width="47.5093" height="41.0471"/>
+  <object id="665" name="vase_6" gid="914" x="714.816" y="688.071" width="42.3396" height="75.9431"/>
+  <object id="666" name="vase_5" gid="848" x="5.97156" y="615.694" width="73.3582" height="55.264"/>
+  <object id="667" name="vase_2" gid="849" x="860.36" y="303.005" width="81.1129" height="55.264"/>
+  <object id="669" name="plant_1" gid="432" x="626.345" y="300.338" width="60.4338" height="59.1413"/>
+  <object id="670" name="plant_4" gid="419" x="136.508" y="671.27" width="104.377" height="112.132"/>
+  <object id="627" gid="111" x="389.828" y="100.009" width="100.5" height="69.4809"/>
+  <object id="628" gid="2" x="605.666" y="459.309" width="48.8018" height="38.4622"/>
+  <object id="632" gid="111" x="626.345" y="103.886" width="92.7449" height="73.3582"/>
+  <object id="637" gid="796" x="752.788" y="266.734" width="32" height="32"/>
+  <object id="715" name="plant_6" gid="432" x="505" y="669" width="49" height="51"/>
+  <object id="716" name="plant_5" gid="419" x="484" y="672" width="32" height="32"/>
+  <object id="717" name="vase_7" gid="848" x="599" y="502" width="41" height="39"/>
+  <object id="718" name="vase_1" gid="847" x="728" y="329" width="47" height="97"/>
+  <object id="719" name="vase_3" gid="861" x="511" y="133" width="43" height="38"/>
+  <object id="720" name="vase_4" gid="914" x="153" y="378" width="43" height="44"/>
+  <object id="721" name="vase_4" gid="849" x="68" y="678" width="60" height="55"/>
+  <object id="783" name="vase_3" gid="914" x="52" y="331" width="55" height="66"/>
+ </objectgroup>
+ <objectgroup id="28" name="SitZones">
+  <object id="770" name="sit_zone" x="660" y="458" width="102" height="37"/>
+  <object id="771" name="sit_zone" x="734" y="91" width="97" height="44"/>
+ </objectgroup>
+ <objectgroup id="25" name="Items_Zone">
+  <object id="723" name="vase_zone_4" x="59" y="626" width="50" height="39"/>
+  <object id="724" name="vase_zone_5" x="-1" y="567" width="59" height="39"/>
+  <object id="726" name="food_zone" x="57" y="195" width="37" height="24"/>
+  <object id="727" name="food_zone" x="93" y="163" width="34" height="39"/>
+  <object id="728" name="vase_zone_3" x="500" y="92" width="50" height="45"/>
+  <object id="729" name="vase_zone_3" x="48" y="268" width="37" height="44"/>
+  <object id="730" name="vase_zone_7" x="588" y="460" width="31" height="42"/>
+  <object id="731" name="vase_zone_6" x="708" y="603" width="40" height="66"/>
+  <object id="732" name="vase_zone_1" x="718" y="253" width="49" height="60"/>
+  <object id="733" name="vase_zone_2" x="849" y="256" width="46" height="45"/>
+  <object id="734" name="vase_zone_4" x="142" y="335" width="51" height="48"/>
+  <object id="738" name="plant_zone_1" x="614" y="240" width="73" height="78"/>
+  <object id="739" name="plant_zone_2" x="562" y="82" width="38" height="49"/>
+  <object id="741" name="plant_zone_4" x="154" y="609" width="67" height="55"/>
+  <object id="742" name="plant_zone_3" x="16" y="279" width="27" height="34"/>
+  <object id="743" name="plant_zone_6" x="515" y="620" width="28" height="51"/>
+  <object id="745" name="plant_zone_7" x="795" y="613" width="48" height="53"/>
+  <object id="746" name="plant_zone_5" x="491" y="625" width="19" height="45"/>
+ </objectgroup>
+ <objectgroup id="31" name="HidingSpots">
+  <object id="791" name="hiding_zone" x="712" y="119" width="120" height="69"/>
+  <object id="792" name="hiding_zone" x="44" y="406" width="108" height="95"/>
+  <object id="794" name="hiding_zone" x="258" y="610" width="85" height="60"/>
+  <object id="795" name="hiding_zone" x="42" y="147" width="119" height="106"/>
+  <object id="797" name="hiding_zone" x="646" y="437" width="130" height="68"/>
+ </objectgroup>
+ <objectgroup id="13" name="Collisions" visible="0">
+  <object id="145" name="collision" type="wall" x="2.58489" y="320.526" width="186.112" height="2.58489"/>
+  <object id="161" name="collision" type="fur" x="477.333" y="638" width="17.3333" height="26.6667"/>
+  <object id="162" x="467.333" y="844" width="2.66667"/>
+  <object id="163" type="fur1" x="470.667" y="592" width="23.3333" height="44.6667"/>
+  <object id="171" name="collision" type="fur_play" x="162.667" y="630.667" width="53.3333" height="32.6667"/>
+  <object id="188" x="298.667" y="800" width="0.666667"/>
+  <object id="191" x="508" y="761.333" height="0.666667"/>
+  <object id="209" name="collision" type="fur" x="645" y="272" width="20" height="25"/>
+  <object id="230" name="collision" type="fur_play" x="784.333" y="147" width="14" height="6.33333"/>
+  <object id="235" name="collision" type="fur" x="273.667" y="46" width="22" height="52"/>
+  <object id="246" name="collision" type="fur" x="-5" y="488" width="20" height="71"/>
+  <object id="247" name="collision" type="fur" x="-3" y="363" width="15" height="53"/>
+  <object id="256" name="collision" type="fur" x="36" y="166.333" width="5" height="42.6667"/>
+  <object id="257" name="collision" type="fur_play" x="38" y="181.333" width="22" height="29.6667"/>
+  <object id="258" name="collision" type="fur" x="135" y="184.667" width="24" height="25.3333"/>
+  <object id="261" name="collision" type="fur" x="2" y="31" width="26" height="75"/>
+  <object id="263" type="fur" x="36" y="37" width="27" height="22"/>
+  <object id="267" name="collision" type="fur" x="156" y="62" width="24" height="22"/>
+  <object id="268" name="collision" type="fur" x="198" y="58" width="18" height="23"/>
+  <object id="274" type="fur_play" x="39" y="301" width="13" height="12"/>
+  <object id="277" type="fur" x="96" y="299" width="26" height="20"/>
+  <object id="300" name="collision" x="510" y="403" width="87" height="66.6667"/>
+  <object id="302" name="collision" x="612" y="435" width="31" height="21"/>
+  <object id="308" name="collision" x="819" y="394" width="71" height="65"/>
+  <object id="310" name="collision" x="-2" y="-3" width="901" height="96">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="313" name="collision" x="738" y="65" width="90" height="21">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="315" name="collision" x="830" y="61" width="60" height="39"/>
+  <object id="317" name="collision" x="143" y="66" width="76" height="26"/>
+  <object id="318" name="collision" x="34" y="71" width="26" height="16"/>
+  <object id="325" name="collision" x="703" y="46" width="24" height="33"/>
+  <object id="326" name="collision" x="389" y="486" width="48" height="13"/>
+  <object id="327" name="collision" x="593" y="51" width="27" height="29"/>
+  <object id="328" name="collision" x="84" y="318" width="73" height="13"/>
+  <object id="329" name="collision" x="164" y="274" width="26" height="52"/>
+  <object id="331" name="collision" x="509" y="370" width="155" height="74"/>
+  <object id="333" name="collision" x="664" y="370" width="233" height="65"/>
+  <object id="334" name="collision" x="847" y="558" width="36" height="22"/>
+  <object id="335" name="collision" x="444" y="478" width="13" height="194"/>
+  <object id="336" name="collision" x="245" y="4" width="15" height="223"/>
+  <object id="480" name="collision" x="154" y="172.667" width="5.33333" height="16.6667"/>
+  <object id="481" name="collision" x="64.6667" y="144.667" width="30.6667" height="14.6667"/>
+  <object id="485" name="collision" x="258" y="205.333" width="29.3333" height="14"/>
+  <object id="486" name="collision" x="266.667" y="186.667" width="9.33333" height="6.66667"/>
+  <object id="487" name="collision" x="4.66667" y="414" width="34.6667" height="21.3333"/>
+  <object id="488" name="collision" x="6" y="542" width="34" height="22"/>
+  <object id="492" name="collision" x="9.33333" y="453.333" width="22.6667" height="14.6667"/>
+  <object id="494" name="collision" x="16" y="642" width="21.3333" height="14"/>
+  <object id="495" name="collision" x="13.3333" y="588.667" width="24" height="10"/>
+  <object id="496" name="collision" x="272.667" y="641.333" width="61.3333" height="22"/>
+  <object id="497" name="collision" x="426" y="556.667" width="18.6667" height="33.3333"/>
+  <object id="498" name="collision" x="430.667" y="608" width="14.6667" height="36.6667"/>
+  <object id="499" name="collision" x="553.333" y="619.333" width="36" height="48.6667"/>
+  <object id="502" name="collision" x="661.333" y="617.333" width="36.6667" height="51.3333"/>
+  <object id="503" name="collision" x="718" y="638" width="12" height="23.3333"/>
+  <object id="504" name="collision" x="804" y="646" width="10" height="11.3333"/>
+  <object id="505" name="collision" x="826.667" y="648.667" width="10.6667" height="8.66667"/>
+  <object id="507" name="collision" x="776.667" y="444.667" width="32.6667" height="15.3333"/>
+  <object id="508" name="collision" x="749.333" y="261.333" width="43.3333" height="12"/>
+  <object id="509" name="collision" x="678" y="248.667" width="50" height="29.3333"/>
+  <object id="510" name="collision" x="870" y="272.667" width="22.6667" height="11.3333"/>
+  <object id="511" name="collision" x="884" y="200" width="13.3333" height="52"/>
+  <object id="514" name="collision" x="561.333" y="111.333" width="16.6667" height="12.6667"/>
+  <object id="515" name="collision" x="590" y="110.667" width="8.66667" height="8.66667"/>
+  <object id="518" name="collision" x="2.66667" y="290.667" width="16" height="12"/>
+  <object id="519" name="collision" x="64.6667" y="301.333" width="12" height="7.33333"/>
+  <object id="520" name="collision" x="18" y="306" width="9.33333" height="8"/>
+  <object id="521" name="collision" x="36.6667" y="320" width="25.3333" height="10.6667"/>
+  <object id="522" name="collision" x="501.333" y="656.667" width="8" height="5.33333"/>
+  <object id="523" name="collision" x="512" y="646" width="8" height="11.3333"/>
+  <object id="524" name="collision" x="849.333" y="642" width="23.3333" height="21.3333"/>
+  <object id="526" name="collision" x="38" y="293.333" width="15.3333" height="16"/>
+  <object id="593" name="collision" x="126" y="424" width="10" height="58">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="595" name="collision" x="66" y="415" width="68" height="12">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="596" name="collision" x="60" y="416" width="9" height="71">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="597" name="collision" x="66" y="475" width="62" height="11">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="601" name="collision" x="61" y="421" width="68" height="63">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="605" name="collision" x="746" y="435.333" width="16" height="15.3333"/>
+  <object id="606" name="collision" x="658.667" y="426" width="13.3333" height="24.6667"/>
+  <object id="609" name="collision" x="657" y="435" width="117" height="21">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="611" name="collision" x="737" y="137.667" width="73.3333" height="29.3333">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="613" name="collision" x="470" y="106.667" width="8.66667" height="30.6667">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="614" name="collision" x="288.667" y="117.333" width="24" height="18">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="615" name="collision" x="60" y="164" width="68.6667" height="64">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="617" name="collision" x="601.333" y="634" width="53.3333" height="34">
+   <properties>
+    <property name="level" value="0"/>
+   </properties>
+  </object>
+  <object id="620" name="collision" x="-4" y="659" width="903" height="22"/>
+  <object id="622" name="collision" x="-28" y="-9" width="26" height="689"/>
+  <object id="623" name="collision" x="894" y="-12" width="21" height="696"/>
+  <object id="626" name="collision" x="690" y="499" width="46" height="20"/>
+  <object id="763" name="collision" x="127" y="163" width="18" height="73">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="766" name="collision" x="60" y="223" width="78" height="16">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="767" name="collision" x="40" y="156" width="17" height="81">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+  <object id="768" name="collision" x="62" y="152" width="68" height="13">
+   <properties>
+    <property name="level" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="30" name="wall_zone">
+  <object id="777" name="wall" x="427" y="475" width="47" height="203"/>
+  <object id="779" name="wall" x="511" y="361" width="388" height="103"/>
+  <object id="780" name="wall" x="2" y="309" width="189" height="23"/>
+  <object id="781" name="wall" x="239" y="-1" width="30" height="235"/>
+ </objectgroup>
+ <objectgroup id="18" name="JumpAreas">
+  <object id="735" name="jump" x="60" y="222" width="70" height="27">
+   <properties>
+    <property name="level" value="1"/>
+    <property name="required_level" value="0"/>
+    <property name="target_x" value="65"/>
+    <property name="target_y" value="190"/>
+   </properties>
+  </object>
+  <object id="737" name="jump" x="68" y="194" width="57" height="21">
+   <properties>
+    <property name="level" value="0"/>
+    <property name="required_level" value="1"/>
+    <property name="target_x" value="55"/>
+    <property name="target_y" value="235"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>
